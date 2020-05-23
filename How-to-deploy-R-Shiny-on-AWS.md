@@ -52,8 +52,12 @@ Would you like to create a personal library
 ~/R/x86_64-pc-linux-gnu-library/3.4
 to install packages into?  (y/n) y
 
+# R package install dplyr on AWS t2.micro freezing
+The issue was that the t2.micro did not have the power to install the dependencies for the script.
+It's a lot easier to simply change the instance type than to create a snapshot - see this video - youtube.com/watch?v=KongDsEdboA
 ```
 
 ### Reference
 1. [How to deploy Shiny Server with AWS](https://www.youtube.com/watch?v=0h9VOQZX6QM)
 2. [Disappearing shiny server log](https://stackoverflow.com/questions/42481165/disappearing-shiny-server-log)
+3. [R package install dplyr on AWS t2.micro freezing](https://stackoverflow.com/questions/43715823/r-package-install-dplyr-on-aws-t2-micro-freezing)
