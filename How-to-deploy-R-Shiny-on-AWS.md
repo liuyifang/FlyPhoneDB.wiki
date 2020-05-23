@@ -1,7 +1,7 @@
 ```bash
 chmod 400 shiny-key.pem
 
-ssh -i "shiny-key.pem" ubuntu@ec2-18-209-225-54.compute-1.amazonaws.com
+ssh -i "shiny-key.pem" ubuntu@ec2-3-85-54-220.compute-1.amazonaws.com
 
 # yifang@Yifangs-MacBook-Pro .ssh % c config 
 HOST shiny
