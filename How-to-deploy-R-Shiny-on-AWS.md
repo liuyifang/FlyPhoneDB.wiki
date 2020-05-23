@@ -1,5 +1,13 @@
 ```bash
-ssh -i "shiny-key.pem" ubuntu@18.212.10.215
+chmod 400 shiny-key.pem
+
+ssh -i "shiny-key.pem" ubuntu@ec2-18-209-225-54.compute-1.amazonaws.com
+
+# yifang@Yifangs-MacBook-Pro .ssh % c config 
+HOST shiny
+     HOSTNAME ec2-18-209-225-54.compute-1.amazonaws.com
+     User ubuntu
+     IdentityFile /Users/yifang/.ssh/shiny-key.pem
 
 ssh shiny
 
@@ -18,18 +26,30 @@ sudo gdebi shiny-server-1.5.13.944-amd64.deb
 # Shiny Server Professional v1.5.13 Administrator's Guide
 sudo nano /etc/shiny-server/shiny-server.conf
 
+# Disappearing shiny server log 
+preserve_logs true;
+
+sudo systemctl restart shiny-server
+
 cd /srv/shiny-server
 
-sudo mv ~/CLP .
+# sudo mv ~/CLP .
 
+git clone git://github.com/liuyifang/CLP.git
+
+git pull
+
+# debug
 sudo cat /var/log/shiny-server/*.log
+
+sudo apt-get install libcurl4-openssl-dev
 
 $ sudo su - shiny
 $ R
 > install.packages("shinythemes")
 
-sudo systemctl restart shiny-server
-
-http://18.212.10.215/CLP/
-
 ```
+
+### Reference
+1. [How to deploy Shiny Server with AWS](https://www.youtube.com/watch?v=0h9VOQZX6QM)
+2. [Disappearing shiny server log](https://stackoverflow.com/questions/42481165/disappearing-shiny-server-log)
