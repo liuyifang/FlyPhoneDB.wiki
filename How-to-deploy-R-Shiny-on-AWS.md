@@ -35,9 +35,9 @@ cd /srv/shiny-server
 
 # sudo mv ~/CLP .
 
-git clone git://github.com/liuyifang/CLP.git
+sudo git clone git://github.com/liuyifang/CLP.git
 
-git pull
+sudo git pull
 
 # debug
 sudo cat /var/log/shiny-server/*.log
