@@ -39,6 +39,8 @@ sudo git clone git://github.com/liuyifang/CLP.git
 
 sudo git pull
 
+sudo chown -R shiny:shiny CLP
+
 # debug
 sudo cat /var/log/shiny-server/*.log
 
