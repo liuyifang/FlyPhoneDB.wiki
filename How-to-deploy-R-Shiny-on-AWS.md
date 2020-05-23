@@ -48,6 +48,10 @@ $ sudo su - shiny
 $ R
 > install.packages("shinythemes")
 
+Would you like to create a personal library
+~/R/x86_64-pc-linux-gnu-library/3.4
+to install packages into?  (y/n) y
+
 ```
 
 ### Reference
