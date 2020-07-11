@@ -1,5 +1,5 @@
 ```bash
-# git clone git://github.com/liuyifang/CLP.git
+git clone https://github.com/liuyifang/CLP.git
 
 git pull
 
