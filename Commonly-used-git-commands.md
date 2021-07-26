@@ -1,5 +1,5 @@
 ```bash
-git clone https://github.com/liuyifang/CLP.git
+git clone https://github.com/liuyifang/FlyPhoneDB.git
 
 git pull
 
